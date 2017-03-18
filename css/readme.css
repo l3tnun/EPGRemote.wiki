@@ -1,0 +1,12 @@
+@media (min-width:700px) {
+    .screenshot {
+        float:left;
+        width: calc(50% - 10px);
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+}
+
+.screenshot {
+     margin-Top: 5px;
+}
